@@ -1,3 +1,28 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/propostas/yuli-delaroli",
+      "destination": "https://proposta-gestao-escola-danca-web-em-vista.tintedhyacinth1.chatgpt.site/"
+    },
+    {
+      "source": "/propostas/logo-web-em-vista.webp",
+      "destination": "https://proposta-gestao-escola-danca-web-em-vista.tintedhyacinth1.chatgpt.site/logo-web-em-vista.webp"
+    },
+    {
+      "source": "/propostas/yuli-delaroli/logo-web-em-vista.webp",
+      "destination": "https://proposta-gestao-escola-danca-web-em-vista.tintedhyacinth1.chatgpt.site/logo-web-em-vista.webp"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/propostas/yuli-delaroli",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ]
 }
